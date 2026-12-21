@@ -1,4 +1,4 @@
-package src.chessgame.domain.Pieces;
+package src.chessgame.domain.pieces;
 
 import src.chessgame.domain.enums.Color;
 

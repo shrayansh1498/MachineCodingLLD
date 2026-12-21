@@ -1,6 +1,6 @@
 package src.chessgame.domain;
 
-import src.chessgame.domain.Pieces.Piece;
+import src.chessgame.domain.pieces.Piece;
 
 public class Cell {
     private final int row;
